@@ -1,0 +1,19 @@
+.alingment{
+    text-align: center;
+}
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+.skills  {
+    display: inline-block;
+    background-color: #14213d;
+    color: white;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 5px;
+}
